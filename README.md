@@ -1,5 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0F0F,100:FDDA24&height=130&section=header&text=Juan%20Facundo%20Ayala&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Stellar%20%2B%20Soroban%20builder%20%C2%B7%20Traceability%20%C2%B7%20Real-world%20problems&descAlignY=62&descSize=16" alt="Juan Facundo Ayala, Stellar builder">
 
+<h3 align="center">I build Stellar contracts where the money follows the rule,<br>and every claim links to a public transaction.</h3>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FDDA24&center=true&vCenter=true&width=820&lines=Rent+deposits+that+come+back+on+their+own;NASA+satellites+that+release+fire+donations;Museum+visits+that+pay+artists+in+one+transaction;Every+claim+backed+by+a+public+Testnet+transaction" alt="Typing animation: rent deposits, NASA-triggered donations, museums that pay artists, every claim backed by a public transaction">
 </p>
@@ -19,7 +21,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 
 ## 🎯 Current focus
 
-- 🏠 **Rent deposits in stablecoins** that return to the tenant unless a claim is proven ([DepoVuelve](https://github.com/jfacundoayala/depovuelve), [Fidedigno](https://github.com/jfacundoayala/fidedigno))
+- 🏠 **Rent deposits in stablecoins** that return to the tenant unless a claim is proven ([Fidedigno](https://github.com/jfacundoayala/fidedigno), [DepoVuelve](https://github.com/jfacundoayala/depovuelve))
 - 🔥 **Parametric payouts** triggered by real data: NASA FIRMS satellites → Soroban → USDC ([brasa](https://github.com/jfacundoayala/brasa))
 - 🎨 **Instant revenue splits** for museums and artists ([UMBRAL](https://github.com/jfacundoayala/umbral))
 - ✅ **Verifiable builds**: GitHub-attested (SEP-55) in Fidedigno and byte-for-byte reproducible (SEP-58, Stellar's new reproducible-build standard) in UMBRAL
@@ -29,7 +31,19 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🛰️ BAQUI</h3>
+      <a href="https://baqui-nasa.vercel.app"><img src="assets/baqui.jpg" width="100%" alt="BAQUI live app"></a>
+      <img src="https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"> <img src="https://img.shields.io/badge/Dancing_with_the_SARs-challenge-64748B?style=flat-square" alt="Dancing with the SARs">
+      <p><b>Is the rural road passable after the rain?</b> BAQUI reads NASA-ISRO's <b>NISAR radar</b>, which sees through clouds, and answers segment by segment, so rescue teams and NGOs don't dispatch blind.</p>
+      <p>Real measurement over <b>1,201.7 km</b> of dirt roads in Chaco: +1.35 dB of echo on the roads after the rain, confirmed by IMERG, SMAP, OPERA and Sentinel-1. Team project; I built most of the web app with Claude Code (32 of 35 commits).</p>
+      <p>
+        <img src="https://img.shields.io/badge/NISAR-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NISAR"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
+      </p>
+      <a href="https://baqui-nasa.vercel.app">🌐 Live app</a> · <a href="https://github.com/thomasskarp/baqui-space-app">🔗 Repo</a>
+    </td>
+    <td width="50%" valign="top">
       <h3>🏠 Fidedigno</h3>
+      <a href="https://fidedigno-codember.vercel.app"><img src="assets/fidedigno.jpg" width="100%" alt="Fidedigno live app"></a>
       <img src="https://img.shields.io/badge/Stellar_Codember_Perú-2026-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Stellar Codember Peru 2026"> <img src="https://img.shields.io/badge/contract-Verified_Build-22C55E?style=flat-square" alt="Verified Build">
       <p>Rent deposit in soles on Stellar. Claims need proof (SHA-256 of the evidence), an arbiter can rule, and <b>every state has a default exit</b>: if nobody acts, the money goes back to the tenant.</p>
       <p>3 full cases on Testnet: arbitration award, automatic 100% refund by a third party, and a signed settlement.</p>
@@ -38,8 +52,22 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
       </p>
       <a href="https://fidedigno-codember.vercel.app">🌐 Live app</a> · <a href="https://stellar.expert/explorer/testnet/contract/CCYHYD6MZ52SONJJWAAXZGETMHC3JQVPEXAQDT6JCQCQMQJLBWURKIFC">⛓️ Contract</a> · <a href="https://github.com/jfacundoayala/fidedigno">🔗 Repo</a>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 UMBRAL</h3>
+      <a href="https://umbralmuseo.vercel.app"><img src="assets/umbral.jpg" width="100%" alt="UMBRAL live app"></a>
+      <img src="https://img.shields.io/badge/FLAT_2026-BAF_×_Stellar-FDDA24?style=flat-square&labelColor=0F0F0F" alt="FLAT 2026 BAF x Stellar"> <img src="https://img.shields.io/badge/Soroban-2_contracts-3B3D28?style=flat-square" alt="2 Soroban contracts">
+      <p>The museum that pays its artists. Entry is free; each 5 USDC "footprint" is <b>split in the same payment</b> between artist, institution and UMBRAL. Visitors get an "Estuve ahí" coin.</p>
+      <p>Both contracts reproducible byte for byte (SEP-58) with public build runs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC">
+      </p>
+      <a href="https://umbralmuseo.vercel.app">🌐 Live app</a> · <a href="https://umbralmuseo.vercel.app/recorrido">▶️ 2-min walkthrough</a> · <a href="https://github.com/jfacundoayala/umbral">🔗 Repo</a>
+    </td>
     <td width="50%" valign="top">
       <h3>🔥 brasa</h3>
+      <a href="https://brasafund.vercel.app"><img src="assets/brasa.jpg" width="100%" alt="brasa live app"></a>
       <img src="https://img.shields.io/badge/Hackathon_Argentina_Space-2026-F97316?style=flat-square" alt="Hackathon Argentina Space 2026"> <img src="https://img.shields.io/badge/tests-35_contract_·_71_oracle-22C55E?style=flat-square" alt="Tests">
       <p>When <b>two NASA satellites</b> confirm the same fire, a Soroban contract pays USDC to the assigned fire station and to relief groups, in one transaction. No withdraw function: nobody can take the fund, not even the team.</p>
       <p>Six filters against false fires: on 2012–2025 Salta data they cut payable days from 1,088 to 110.</p>
@@ -51,17 +79,8 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎨 UMBRAL</h3>
-      <img src="https://img.shields.io/badge/FLAT_2026-BAF_×_Stellar-FDDA24?style=flat-square&labelColor=0F0F0F" alt="FLAT 2026 BAF x Stellar"> <img src="https://img.shields.io/badge/Soroban-2_contracts-3B3D28?style=flat-square" alt="2 Soroban contracts">
-      <p>The museum that pays its artists. Entry is free; each 5 USDC "footprint" is <b>split in the same payment</b> between artist, institution and UMBRAL. Visitors get an "Estuve ahí" coin.</p>
-      <p>Both contracts reproducible byte for byte (SEP-58) with public build runs.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC">
-      </p>
-      <a href="https://umbralmuseo.vercel.app">🌐 Live app</a> · <a href="https://umbralmuseo.vercel.app/recorrido">▶️ 2-min walkthrough</a> · <a href="https://github.com/jfacundoayala/umbral">🔗 Repo</a>
-    </td>
-    <td width="50%" valign="top">
       <h3>🔑 DepoVuelve</h3>
+      <a href="https://jfacundoayala.github.io/depovuelve/"><img src="assets/depovuelve.jpg" width="100%" alt="DepoVuelve live app"></a>
       <img src="https://img.shields.io/badge/Pura_Vida_Bootcamp-week_4_task-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Pura Vida Bootcamp, week 4 task">
       <p>Rent deposit in USDC for <b>Costa Rica</b>. The money sits in the contract, not with the landlord or the agency, and leaves only by the rules everyone signed: if nobody acts, it <b>returns to the tenant by default</b>. Includes an rDEPO receipt token.</p>
       <p>
@@ -69,24 +88,13 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
       </p>
       <a href="https://jfacundoayala.github.io/depovuelve/">🌐 Live app</a> · <a href="https://stellar.expert/explorer/testnet/contract/CDKIJEGTDWCPPVT5MQDAUTXELG2B3BTVOYCG3T7D3EQ2VTTJFJXYEWHP">⛓️ Contract</a> · <a href="https://github.com/jfacundoayala/depovuelve">🔗 Repo</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>📦 GALCOA+ on Stellar</h4>
+      <a href="https://galcoa-stellar.vercel.app/"><img src="assets/galcoa.jpg" width="100%" alt="GALCOA+ live app"></a>
       <img src="https://img.shields.io/badge/Código_Cordillera-Scale_track-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Código Cordillera, Scale track"> <img src="https://img.shields.io/badge/tests-396-22C55E?style=flat-square" alt="396 tests">
       <p><sub><b>What it is:</b> for distributors, a delivery note that gets paid only when the delivery is verified. Coded rules check each delivery <i>before</i> it is anchored (green, yellow or red); AI agents can propose or stop, never decide; only a 32-byte hash goes on-chain. A Soroban <b>registry</b> needs two different approvers and an <b>escrow</b> pays only if the batch is still valid.</sub></p>
       <p><sub><b>Work done during the event:</b> escrow v4 deployed (one delivery backs one payment), agents tested with real models and fallback, per-field provenance, prompt-injection defense, photo and voice evidence, confirmation by WhatsApp link without a wallet, and CI that checks the deployed WASM matches the repo.</sub></p>
       <sub><a href="https://galcoa-stellar.vercel.app/">🌐 Live app</a> · <a href="https://galcoa-stellar.vercel.app/verificar">🔎 Verifier</a> · <a href="https://stellar.expert/explorer/testnet/contract/CCNUNX6W7MPIPABZQOWOCBF46G4HDWQT6YW3OPKNT7ZGRA5MZKTRK5JV">⛓️ Contract</a> · <a href="https://github.com/GALCOA-Stellar/galcoa-stellar">🔗 Repo</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛰️ BAQUI</h3>
-      <img src="https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"> <img src="https://img.shields.io/badge/Dancing_with_the_SARs-challenge-64748B?style=flat-square" alt="Dancing with the SARs">
-      <p><b>Is the rural road passable after the rain?</b> BAQUI reads NASA-ISRO's <b>NISAR radar</b>, which sees through clouds, and answers segment by segment, so rescue teams and NGOs don't dispatch blind.</p>
-      <p>Real measurement over <b>1,201.7 km</b> of dirt roads in Chaco: +1.35 dB of echo on the roads after the rain, confirmed by IMERG, SMAP, OPERA and Sentinel-1. Team project; I built most of the web app with Claude Code (32 of 35 commits).</p>
-      <p>
-        <img src="https://img.shields.io/badge/NISAR-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NISAR"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
-      </p>
-      <a href="https://baqui-nasa.vercel.app">🌐 Live app</a> · <a href="https://github.com/thomasskarp/baqui-space-app">🔗 Repo</a>
     </td>
   </tr>
 </table>
