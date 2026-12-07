@@ -61,7 +61,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
     </td>
     <td width="50%" valign="top">
       <h3>🔑 DepoVuelve</h3>
-      <img src="https://img.shields.io/badge/Pura_Vida_Bootcamp-Stellar-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Pura Vida Bootcamp">
+      <img src="https://img.shields.io/badge/Pura_Vida_Bootcamp-task-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Pura Vida Bootcamp task">
       <p>Rent deposit in USDC for <b>Costa Rica</b>. The money sits in the contract, not with the landlord or the agency, and leaves only by the rules everyone signed: if nobody acts, it <b>returns to the tenant by default</b>. Includes an rDEPO receipt token.</p>
       <p>
         <img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC">
@@ -72,7 +72,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
   <tr>
     <td width="50%" valign="top">
       <h4>📦 GALCOA+ on Stellar</h4>
-      <img src="https://img.shields.io/badge/Código_Cordillera-Scale_track-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Código Cordillera, Scale track"> <img src="https://img.shields.io/badge/tests-412-22C55E?style=flat-square" alt="412 tests">
+      <img src="https://img.shields.io/badge/Código_Cordillera-Scale_track-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Código Cordillera, Scale track"> <img src="https://img.shields.io/badge/tests-396-22C55E?style=flat-square" alt="396 tests">
       <p><sub><b>What it is:</b> for distributors, a delivery note that gets paid only when the delivery is verified. Coded rules check each delivery <i>before</i> it is anchored (green, yellow or red); AI agents can propose or stop, never decide; only a 32-byte hash goes on-chain. A Soroban <b>registry</b> needs two different approvers and an <b>escrow</b> pays only if the batch is still valid.</sub></p>
       <p><sub><b>Work done during the event:</b> escrow v4 deployed (one delivery backs one payment), agents tested with real models and fallback, per-field provenance, prompt-injection defense, photo and voice evidence, confirmation by WhatsApp link without a wallet, and CI that checks the deployed WASM matches the repo.</sub></p>
       <sub><a href="https://galcoa-stellar.vercel.app/">🌐 Live app</a> · <a href="https://galcoa-stellar.vercel.app/verificar">🔎 Verifier</a> · <a href="https://stellar.expert/explorer/testnet/contract/CCNUNX6W7MPIPABZQOWOCBF46G4HDWQT6YW3OPKNT7ZGRA5MZKTRK5JV">⛓️ Contract</a> · <a href="https://github.com/GALCOA-Stellar/galcoa-stellar">🔗 Repo</a></sub>
