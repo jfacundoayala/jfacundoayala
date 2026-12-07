@@ -11,7 +11,7 @@
 
 ## 👋 About me
 
-<p align="center"><b>Stellar builder · Code + Law + Traceability</b></p>
+<p align="center"><b>Stellar builder · Code + Law + Traceability</b><br><sub>8 Stellar builds · 6 hackathons &amp; ideathons in 2 months · 🥉 3rd place at NEA TECH</sub></p>
 
 Builder from **Resistencia, Chaco, Argentina** (GMT-3). Since September 2026 I build software by **directing Claude Code**: I define the problem, research the real-world rules behind it, review every change and verify it on-chain before calling it done.
 
@@ -22,7 +22,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 - 🏠 **Rent deposits in stablecoins** that return to the tenant unless a claim is proven ([DepoVuelve](https://github.com/jfacundoayala/depovuelve), [Fidedigno](https://github.com/jfacundoayala/fidedigno))
 - 🔥 **Parametric payouts** triggered by real data: NASA FIRMS satellites → Soroban → USDC ([brasa](https://github.com/jfacundoayala/brasa))
 - 🎨 **Instant revenue splits** for museums and artists ([UMBRAL](https://github.com/jfacundoayala/umbral))
-- ✅ **Verifiable builds** (SEP-58 / Verified Build) and public proof for every claim in a README
+- ✅ **Verifiable builds**: GitHub-attested (SEP-55) in Fidedigno and byte-for-byte reproducible (SEP-58, Stellar's new reproducible-build standard) in UMBRAL
 
 ## 🚀 Featured projects
 
@@ -40,7 +40,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
     </td>
     <td width="50%" valign="top">
       <h3>🔥 brasa</h3>
-      <img src="https://img.shields.io/badge/Hackathon_Argentina_Space-2026-F97316?style=flat-square" alt="Hackathon Argentina Space 2026"> <img src="https://img.shields.io/badge/tests-32_contract_·_63_oracle-22C55E?style=flat-square" alt="Tests">
+      <img src="https://img.shields.io/badge/Hackathon_Argentina_Space-2026-F97316?style=flat-square" alt="Hackathon Argentina Space 2026"> <img src="https://img.shields.io/badge/tests-35_contract_·_71_oracle-22C55E?style=flat-square" alt="Tests">
       <p>When <b>two NASA satellites</b> confirm the same fire, a Soroban contract pays USDC to the assigned fire station and to relief groups, in one transaction. No withdraw function: nobody can take the fund, not even the team.</p>
       <p>Six filters against false fires: on 2012–2025 Salta data they cut payable days from 1,088 to 110.</p>
       <p>
@@ -54,7 +54,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
       <h3>🎨 UMBRAL</h3>
       <img src="https://img.shields.io/badge/FLAT_2026-BAF_×_Stellar-FDDA24?style=flat-square&labelColor=0F0F0F" alt="FLAT 2026 BAF x Stellar"> <img src="https://img.shields.io/badge/Soroban-2_contracts-3B3D28?style=flat-square" alt="2 Soroban contracts">
       <p>The museum that pays its artists. Entry is free; each 5 USDC "footprint" is <b>split in the same payment</b> between artist, institution and UMBRAL. Visitors get an "Estuve ahí" coin.</p>
-      <p>Both contracts verifiable (SEP-58) with public build runs.</p>
+      <p>Both contracts reproducible byte for byte (SEP-58) with public build runs.</p>
       <p>
         <img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC">
       </p>
@@ -98,7 +98,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 |---|---|---|
 | ☕ **Boleto Lleno** | A coffee-picking voucher that can only be issued if its money is already set aside (Costa Rica). My first Soroban contract. Pura Vida Bootcamp, week 2 task, with CI tests. | [App](https://jfacundoayala.github.io/boleto-lleno/) · [Repo](https://github.com/jfacundoayala/boleto-lleno) |
 | 🚀 **Lumen Rocket** | On-chain crash mini-game: the explosion point is drawn by the contract when you sign, per-type TTL handling, Stellar Wallets Kit. Pura Vida Bootcamp, week 3 task. | [App](https://jfacundoayala.github.io/lumen-rocket/) · [Repo](https://github.com/jfacundoayala/lumen-rocket) |
-| 🧉 **Mate Stellar** | Send a "mate" in XLM or USDC on Testnet. Pura Vida Bootcamp, week 1 task. | [Repo](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1) |
+| 🧉 **Mate Stellar** | Send a "mate" in XLM or USDC on Testnet. Pura Vida Bootcamp, week 1 task. | [Repo](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1/tree/feature/juan-facundo-ayala/juan-facundo-ayala) |
 
 </details>
 
@@ -109,9 +109,9 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
    → ⛓️ Testnet transactions → ✅ Verified build → 📄 README with every proof linked
 ```
 
-- Every number in a README links to its source; every claim links to a transaction on stellar.expert
+- Numbers in my READMEs link to their source, and on-chain claims link to the transaction on stellar.expert
 - Contracts are designed so **no one can lock the money by staying silent**: each state has a default exit
-- Independent reviews before shipping (Stellar Raven, Devin, code review), documented in each repo
+- Independent reviews before shipping (Stellar Raven, Devin, code review), e.g. [Fidedigno's review log](https://github.com/jfacundoayala/fidedigno/blob/main/docs/auditorias.md)
 
 ## 🛠️ Tools
 
@@ -135,7 +135,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 | 🇵🇪 **Stellar Codember Perú 2026** | [Fidedigno](https://github.com/jfacundoayala/fidedigno) | Verified Build contract, 3 complete cases on Testnet |
 | 🎨 **Hackathon Sin Coordenada · FLAT 2026** (BAF × Stellar) | [UMBRAL](https://github.com/jfacundoayala/umbral) | 2 Soroban contracts verifiable with SEP-58 |
 | 🛰️ **Hackathon Argentina Space 2026** | [brasa](https://github.com/jfacundoayala/brasa) | End-to-end NASA → Soroban → USDC payout on Testnet |
-| 🌴 **Pura Vida Bootcamp** (Stellar) | [Mate Stellar](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1) · [Boleto Lleno](https://github.com/jfacundoayala/boleto-lleno) · [Lumen Rocket](https://github.com/jfacundoayala/lumen-rocket) · [DepoVuelve](https://github.com/jfacundoayala/depovuelve) | One task per week: W1 first payment · W2 first contract · W3 TTL & wallets · W4 money inside the idea |
+| 🌴 **Pura Vida Bootcamp** (Stellar) | [Mate Stellar](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1/tree/feature/juan-facundo-ayala/juan-facundo-ayala) · [Boleto Lleno](https://github.com/jfacundoayala/boleto-lleno) · [Lumen Rocket](https://github.com/jfacundoayala/lumen-rocket) · [DepoVuelve](https://github.com/jfacundoayala/depovuelve) | One task per week: W1 first payment · W2 first contract · W3 TTL & wallets · W4 money inside the idea |
 | 🥉 **Ideathon NEA TECH 2026** · Hedera track | GALCOA+ (team) | **3rd place** |
 | 🚀 **NASA Space Apps Challenge 2026** · Dancing with the SARs | [BAQUI](https://baqui-nasa.vercel.app) (team) | NISAR radar over 1,201.7 km of rural roads in Chaco |
 
