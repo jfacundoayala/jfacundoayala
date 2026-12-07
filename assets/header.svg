@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Juan Facundo Ayala, Stellar and Soroban builder. Code, law and traceability.">
+  <rect x="0" y="0" width="900" height="230" rx="18" fill="#0F0F0F"/>
+  <rect x="0" y="0" width="10" height="230" rx="5" fill="#FDDA24"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="44" y="62" font-size="14" letter-spacing="3" fill="#FDDA24">RESISTENCIA · CHACO · ARGENTINA</text>
+    <text x="44" y="112" font-size="40" font-weight="700" fill="#FFFFFF">Juan Facundo Ayala</text>
+    <text x="44" y="146" font-size="18" fill="#D9D9D9">Stellar + Soroban builder</text>
+    <text x="44" y="176" font-size="18" fill="#FDDA24">Code + Law + Traceability</text>
+  </g>
+  <rect x="500" y="28" width="372" height="174" rx="12" fill="#161616" stroke="#2C2C2C"/>
+  <g font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13">
+    <text x="520" y="54" fill="#8A8A8A">ledger · stellar testnet</text>
+    <line x1="520" y1="66" x2="852" y2="66" stroke="#2C2C2C" stroke-dasharray="4 4"/>
+    <text x="520" y="92" fill="#22C55E">✓</text><text x="540" y="92" fill="#EDEDED">deposit back to tenant</text><text x="852" y="92" text-anchor="end" fill="#8A8A8A">fidedigno</text>
+    <text x="520" y="118" fill="#22C55E">✓</text><text x="540" y="118" fill="#EDEDED">fire confirmed → USDC</text><text x="852" y="118" text-anchor="end" fill="#8A8A8A">brasa</text>
+    <text x="520" y="144" fill="#22C55E">✓</text><text x="540" y="144" fill="#EDEDED">artist paid, same tx</text><text x="852" y="144" text-anchor="end" fill="#8A8A8A">umbral</text>
+    <text x="520" y="170" fill="#22C55E">✓</text><text x="540" y="170" fill="#EDEDED">delivery verified → paid</text><text x="852" y="170" text-anchor="end" fill="#8A8A8A">galcoa+</text>
+    <text x="520" y="192" font-size="11" fill="#6B6B6B">on-chain proof for each one below ↓</text>
+  </g>
+</svg>
