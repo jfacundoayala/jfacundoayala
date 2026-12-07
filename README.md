@@ -63,7 +63,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
     </td>
     <td width="50%" valign="top">
       <h3>🔑 DepoVuelve</h3>
-      <img src="https://img.shields.io/badge/Pura_Vida_Bootcamp-task-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Pura Vida Bootcamp task">
+      <img src="https://img.shields.io/badge/Pura_Vida_Bootcamp-week_4_task-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Pura Vida Bootcamp, week 4 task">
       <p>Rent deposit in USDC for <b>Costa Rica</b>. The money sits in the contract, not with the landlord or the agency, and leaves only by the rules everyone signed: if nobody acts, it <b>returns to the tenant by default</b>. Includes an rDEPO receipt token.</p>
       <p>
         <img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC">
@@ -97,9 +97,9 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 
 | Project | What it is | Links |
 |---|---|---|
-| ☕ **Boleto Lleno** | A coffee-picking voucher that can only be issued if its money is already set aside (Costa Rica). My first Soroban contract (Pura Vida Bootcamp), with CI tests. | [App](https://jfacundoayala.github.io/boleto-lleno/) · [Repo](https://github.com/jfacundoayala/boleto-lleno) |
-| 🚀 **Lumen Rocket** | On-chain crash mini-game: the explosion point is drawn by the contract when you sign, per-type TTL handling, Stellar Wallets Kit. Pura Vida Bootcamp task. | [App](https://jfacundoayala.github.io/lumen-rocket/) · [Repo](https://github.com/jfacundoayala/lumen-rocket) |
-| 🧉 **Mate Stellar** | Send a "mate" in XLM or USDC on Testnet. Pura Vida Bootcamp, task 1. | [Repo](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1) |
+| ☕ **Boleto Lleno** | A coffee-picking voucher that can only be issued if its money is already set aside (Costa Rica). My first Soroban contract. Pura Vida Bootcamp, week 2 task, with CI tests. | [App](https://jfacundoayala.github.io/boleto-lleno/) · [Repo](https://github.com/jfacundoayala/boleto-lleno) |
+| 🚀 **Lumen Rocket** | On-chain crash mini-game: the explosion point is drawn by the contract when you sign, per-type TTL handling, Stellar Wallets Kit. Pura Vida Bootcamp, week 3 task. | [App](https://jfacundoayala.github.io/lumen-rocket/) · [Repo](https://github.com/jfacundoayala/lumen-rocket) |
+| 🧉 **Mate Stellar** | Send a "mate" in XLM or USDC on Testnet. Pura Vida Bootcamp, week 1 task. | [Repo](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1) |
 
 </details>
 
@@ -136,7 +136,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 | 🇵🇪 **Stellar Codember Perú 2026** | [Fidedigno](https://github.com/jfacundoayala/fidedigno) | Verified Build contract, 3 complete cases on Testnet |
 | 🎨 **Hackathon Sin Coordenada · FLAT 2026** (BAF × Stellar) | [UMBRAL](https://github.com/jfacundoayala/umbral) | 2 Soroban contracts verifiable with SEP-58 |
 | 🛰️ **Hackathon Argentina Space 2026** | [brasa](https://github.com/jfacundoayala/brasa) | End-to-end NASA → Soroban → USDC payout on Testnet |
-| 🌴 **Pura Vida Bootcamp** (Stellar) | [Mate Stellar](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1) · [Boleto Lleno](https://github.com/jfacundoayala/boleto-lleno) · [Lumen Rocket](https://github.com/jfacundoayala/lumen-rocket) · [DepoVuelve](https://github.com/jfacundoayala/depovuelve) | One task per stage: first payment, first contract, TTL & wallets, money inside the idea |
+| 🌴 **Pura Vida Bootcamp** (Stellar) | [Mate Stellar](https://github.com/jfacundoayala/Pura-Vida-Bootcamp-1) · [Boleto Lleno](https://github.com/jfacundoayala/boleto-lleno) · [Lumen Rocket](https://github.com/jfacundoayala/lumen-rocket) · [DepoVuelve](https://github.com/jfacundoayala/depovuelve) | One task per week: W1 first payment · W2 first contract · W3 TTL & wallets · W4 money inside the idea |
 | 🥉 **Ideathon NEA TECH 2026** · Hedera track | GALCOA+ (team) | **3rd place** |
 | 🚀 **NASA Space Apps Challenge 2026** · Dancing with the SARs | [BAQUI](https://baqui-nasa.vercel.app) (team) | NISAR radar over 1,201.7 km of rural roads in Chaco |
 
