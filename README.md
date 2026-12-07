@@ -75,7 +75,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
       <img src="https://img.shields.io/badge/Código_Cordillera-Scale_track-FDDA24?style=flat-square&labelColor=0F0F0F" alt="Código Cordillera, Scale track"> <img src="https://img.shields.io/badge/tests-412-22C55E?style=flat-square" alt="412 tests">
       <p><sub><b>What it is:</b> for distributors, a delivery note that gets paid only when the delivery is verified. Coded rules check each delivery <i>before</i> it is anchored (green, yellow or red); AI agents can propose or stop, never decide; only a 32-byte hash goes on-chain. A Soroban <b>registry</b> needs two different approvers and an <b>escrow</b> pays only if the batch is still valid.</sub></p>
       <p><sub><b>Work done during the event:</b> escrow v4 deployed (one delivery backs one payment), agents tested with real models and fallback, per-field provenance, prompt-injection defense, photo and voice evidence, confirmation by WhatsApp link without a wallet, and CI that checks the deployed WASM matches the repo.</sub></p>
-      <sub><a href="https://galcoa-stellar.vercel.app/">🌐 Live app</a> · <a href="https://galcoa-stellar.vercel.app/verificar">🔎 Verifier</a> · <a href="https://stellar.expert/explorer/testnet/contract/CCNUNX6W7MPIPABZQOWOCBF46G4HDWQT6YW3OPKNT7ZGRA5MZKTRK5JV">⛓️ Contract</a></sub>
+      <sub><a href="https://galcoa-stellar.vercel.app/">🌐 Live app</a> · <a href="https://galcoa-stellar.vercel.app/verificar">🔎 Verifier</a> · <a href="https://stellar.expert/explorer/testnet/contract/CCNUNX6W7MPIPABZQOWOCBF46G4HDWQT6YW3OPKNT7ZGRA5MZKTRK5JV">⛓️ Contract</a> · <a href="https://github.com/GALCOA-Stellar/galcoa-stellar">🔗 Repo</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🛰️ BAQUI</h3>
@@ -130,7 +130,7 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 
 | Event | Project | Result / scope |
 |---|---|---|
-| ⛰️ **Código Cordillera** · Scale track (Stellar) | [GALCOA+ on Stellar](https://galcoa-stellar.vercel.app/) | Registry + escrow contracts, real-model agents and WASM verification shipped during the event |
+| ⛰️ **Código Cordillera** · Scale track (Stellar) | [GALCOA+ on Stellar](https://github.com/GALCOA-Stellar/galcoa-stellar) | Registry + escrow contracts, real-model agents and WASM verification shipped during the event |
 | 🇵🇪 **Stellar Codember Perú 2026** | [Fidedigno](https://github.com/jfacundoayala/fidedigno) | Verified Build contract, 3 complete cases on Testnet |
 | 🎨 **Hackathon Sin Coordenada · FLAT 2026** (BAF × Stellar) | [UMBRAL](https://github.com/jfacundoayala/umbral) | 2 Soroban contracts verifiable with SEP-58 |
 | 🛰️ **Hackathon Argentina Space 2026** | [brasa](https://github.com/jfacundoayala/brasa) | End-to-end NASA → Soroban → USDC payout on Testnet |
