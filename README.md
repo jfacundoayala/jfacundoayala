@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0F0F,100:FDDA24&height=130&section=header&text=Juan%20Facundo%20Ayala&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Stellar%20builder%20%C2%B7%20Traceability%20%C2%B7%20Real-world%20problems&descAlignY=62&descSize=16" alt="Juan Facundo Ayala, Stellar builder">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0F0F,100:FDDA24&height=130&section=header&text=Juan%20Facundo%20Ayala&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Stellar%20%26%20Soroban%20builder%20%C2%B7%20Traceability%20%C2%B7%20Real-world%20problems&descAlignY=62&descSize=16" alt="Juan Facundo Ayala, Stellar builder">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FDDA24&center=true&vCenter=true&width=820&lines=Rent+deposits+that+come+back+on+their+own;NASA+satellites+that+release+fire+donations;Museum+visits+that+pay+artists+in+one+transaction;Every+claim+backed+by+a+public+Testnet+transaction" alt="Typing animation: rent deposits, NASA-triggered donations, museums that pay artists, every claim backed by a public transaction">
@@ -12,9 +12,11 @@
 
 ## 👋 About me
 
+<p align="center"><b>Stellar builder · Code + Law + Traceability</b></p>
+
 Builder from **Resistencia, Chaco, Argentina** (GMT-3). Since September 2026 I build software by **directing Claude Code**: I define the problem, research the real-world rules behind it, review every change and verify it on-chain before calling it done.
 
-I focus on **Stellar and Soroban** because they let me write the rule that protects people into a contract that nobody can quietly change. Before writing code I study the law and the money flow of the problem (rent deposits, donations, artist payments), and every project ships with its **sources, its Testnet transactions and its tests**. My background is traceability: knowing where each piece of data comes from, who recorded it and how anyone can check it.
+I focus on **Stellar and Soroban** because they let me write the rule that protects people into a contract that nobody can quietly change. Before writing code I study the law and the money flow of the problem (rent deposits, donations, artist payments), and every project ships with its **sources, its Testnet transactions and its tests**. My background is **traceability**: being able to follow the full history of every piece of data and every payment (where it came from, who recorded it, what changed and when) so that anyone can check it without trusting me.
 
 ## 🎯 Current focus
 
