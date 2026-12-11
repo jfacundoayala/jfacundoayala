@@ -20,23 +20,23 @@ I focus on **Stellar and Soroban** because they let me write the rule that prote
 
 My three flagship builds, in order:
 
-- 🛰️ **[BAQUI](https://baqui-nasa.vercel.app)**: NASA radar that tells rescue teams if a rural road is passable after the rain (team project)
-- 🏠 **[Fidedigno](https://github.com/jfacundoayala/fidedigno)**: rent deposits in stablecoins that return to the tenant unless a claim is proven
 - 🎨 **[UMBRAL](https://github.com/jfacundoayala/UMBRAL)**: a museum that splits every visit's payment between artist, institution and platform in one transaction
+- 🏠 **[Fidedigno](https://github.com/jfacundoayala/fidedigno)**: rent deposits in stablecoins that return to the tenant unless a claim is proven
+- 🛰️ **[BAQUI](https://baqui-nasa.vercel.app)**: NASA radar that tells rescue teams if a rural road is passable after the rain (team project)
 - ✅ **Verifiable builds** across them: GitHub-attested (SEP-55) in Fidedigno, byte-for-byte reproducible (SEP-58, Stellar's new reproducible-build standard) in UMBRAL
 
 ## 🚀 Flagship projects
 
 <table>
   <tr>
-    <td width="46%" valign="top"><a href="https://baqui-nasa.vercel.app"><img src="assets/baqui.jpg" width="100%" alt="BAQUI live app"></a></td>
+    <td width="46%" valign="top"><a href="https://umbralmuseo.vercel.app"><img src="assets/umbral.jpg" width="100%" alt="UMBRAL live app"></a></td>
     <td width="54%" valign="top">
-      <h3>🛰️ BAQUI</h3>
-      <img src="https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"> <img src="https://img.shields.io/badge/Dancing_with_the_SARs-challenge-64748B?style=flat-square" alt="Dancing with the SARs">
-      <p><b>Is the rural road passable after the rain?</b> In Chaco, a road that looks fine on a map can be mud after a storm, and rescue teams and NGOs often find out on arrival. BAQUI reads NASA-ISRO's <b>NISAR radar</b>, which sees through clouds, and answers segment by segment <i>before</i> anyone is dispatched.</p>
-      <p>Real measurement over <b>1,201.7 km</b> of dirt roads: +1.35 dB of echo on the roads after the rain, cross-checked against IMERG, SMAP, OPERA and Sentinel-1. Team project for NASA Space Apps 2026; I built most of the web app with Claude Code (32 of 35 commits).</p>
-      <p><img src="https://img.shields.io/badge/NISAR-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NISAR"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap"></p>
-      <a href="https://baqui-nasa.vercel.app">🌐 Live app</a> · <a href="https://github.com/thomasskarp/baqui-space-app">🔗 Repo</a>
+      <h3>🎨 UMBRAL</h3>
+      <img src="https://img.shields.io/badge/FLAT_2026-BAF_×_Stellar-FDDA24?style=flat-square&labelColor=0F0F0F" alt="FLAT 2026 BAF x Stellar"> <img src="https://img.shields.io/badge/Soroban-2_contracts-3B3D28?style=flat-square" alt="2 Soroban contracts">
+      <p><b>The museum that pays its artists.</b> Entry is free. Each 5 USDC "footprint" a visitor leaves is <b>split in the same payment</b> between the artist, the institution and UMBRAL, so nobody waits for a settlement. In return the visitor gets an "Estuve ahí" ("I was there") coin.</p>
+      <p>Two Soroban contracts, both <b>reproducible byte for byte</b> (SEP-58) with public build runs, so anyone can check that the code on the network is the code in the repo. There is a 2-minute walkthrough of the full flow.</p>
+      <p><img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC"></p>
+      <a href="https://umbralmuseo.vercel.app">🌐 Live app</a> · <a href="https://umbralmuseo.vercel.app/recorrido">▶️ 2-min walkthrough</a> · <a href="https://github.com/jfacundoayala/UMBRAL">🔗 Repo</a>
     </td>
   </tr>
   <tr>
@@ -51,14 +51,14 @@ My three flagship builds, in order:
     </td>
   </tr>
   <tr>
-    <td width="46%" valign="top"><a href="https://umbralmuseo.vercel.app"><img src="assets/umbral.jpg" width="100%" alt="UMBRAL live app"></a></td>
+    <td width="46%" valign="top"><a href="https://baqui-nasa.vercel.app"><img src="assets/baqui.jpg" width="100%" alt="BAQUI live app"></a></td>
     <td width="54%" valign="top">
-      <h3>🎨 UMBRAL</h3>
-      <img src="https://img.shields.io/badge/FLAT_2026-BAF_×_Stellar-FDDA24?style=flat-square&labelColor=0F0F0F" alt="FLAT 2026 BAF x Stellar"> <img src="https://img.shields.io/badge/Soroban-2_contracts-3B3D28?style=flat-square" alt="2 Soroban contracts">
-      <p><b>The museum that pays its artists.</b> Entry is free. Each 5 USDC "footprint" a visitor leaves is <b>split in the same payment</b> between the artist, the institution and UMBRAL, so nobody waits for a settlement. In return the visitor gets an "Estuve ahí" ("I was there") coin.</p>
-      <p>Two Soroban contracts, both <b>reproducible byte for byte</b> (SEP-58) with public build runs, so anyone can check that the code on the network is the code in the repo. There is a 2-minute walkthrough of the full flow.</p>
-      <p><img src="https://img.shields.io/badge/Soroban-0F0F0F?style=flat-square&logo=stellar&logoColor=white" alt="Soroban"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/USDC-2775CA?style=flat-square" alt="USDC"></p>
-      <a href="https://umbralmuseo.vercel.app">🌐 Live app</a> · <a href="https://umbralmuseo.vercel.app/recorrido">▶️ 2-min walkthrough</a> · <a href="https://github.com/jfacundoayala/UMBRAL">🔗 Repo</a>
+      <h3>🛰️ BAQUI</h3>
+      <img src="https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"> <img src="https://img.shields.io/badge/Dancing_with_the_SARs-challenge-64748B?style=flat-square" alt="Dancing with the SARs">
+      <p><b>Is the rural road passable after the rain?</b> In Chaco, a road that looks fine on a map can be mud after a storm, and rescue teams and NGOs often find out on arrival. BAQUI reads NASA-ISRO's <b>NISAR radar</b>, which sees through clouds, and answers segment by segment <i>before</i> anyone is dispatched.</p>
+      <p>Real measurement over <b>1,201.7 km</b> of dirt roads: +1.35 dB of echo on the roads after the rain, cross-checked against IMERG, SMAP, OPERA and Sentinel-1. Team project for NASA Space Apps 2026; I built most of the web app with Claude Code (32 of 35 commits).</p>
+      <p><img src="https://img.shields.io/badge/NISAR-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NISAR"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap"></p>
+      <a href="https://baqui-nasa.vercel.app">🌐 Live app</a> · <a href="https://github.com/thomasskarp/baqui-space-app">🔗 Repo</a>
     </td>
   </tr>
 </table>
